@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ราชาแห่งกุ้งเผา - แกลเลอรีและวิดีโอ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🔥 ราชาแห่งกุ้งเผา (King of Grilled Prawns) 🔥</h1>
+        <p>ภาพบรรยากาศความอร่อยและคลิปการย่างกุ้งสดๆ</p>
+    </header>
+
+    <nav>
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">ความเป็นมาและเคล็ดลับ</a>
+        <a href="gallery.html" class="active">แกลเลอรี & วิดีโอ</a>
+        <a href="table.html">ตารางขนาดและราคา</a>
+        <a href="contact.html">สั่งจอง / ติดต่อเรา</a>
+    </nav>
+
+    <div class="top-bar">
+        <span id="clock"></span>
+        <button class="theme-btn" onclick="toggleTheme()">🌓 เปลี่ยนธีมสี</button>
+    </div>
+
+    <main>
+        <h2>ประมวลภาพความอร่อย</h2>
+        <div class="gallery-grid">
+            <img src="media/images/kung1.jpg" alt="กุ้งเผาผ่าหลัง">
+            <img src="media/images/kung2.jpg" alt="มันกุ้งเยิ้มๆ">
+            <img src="media/images/kung3.jpg" alt="น้ำจิ้มซีฟู้ดรสเด็ด">
+        </div>
+
+        <h2 style="margin-top: 25px;">วิดีโอการย่างกุ้งบนเตาถ่าน</h2>
+        <p>ชมความฉ่ำของมันกุ้งขณะกำลังเดือดบนเตาถ่านร้อนๆ</p>
+        <!-- ใส่ไฟล์วิดีโอชื่อ grill.mp4 ในโฟลเดอร์ media/video-audio/ -->
+        <video width="100%" controls style="border-radius: 8px; margin-top: 10px;">
+            <source src="media/video-audio/grill.mp4" type="video/mp4">
+            เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+        </video>
+    </main>
+
+    <footer>
+        <p>จัดทำโดย [นาย อนพัช ทองอ่อน] | <a href="https://www.wongnai.com" target="_blank">ค้นหาร้านกุ้งเผาแนะนำบน Wongnai</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

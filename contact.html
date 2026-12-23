@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ราชาแห่งกุ้งเผา - สั่งจองและติดต่อเรา</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🔥 ราชาแห่งกุ้งเผา (King of Grilled Prawns) 🔥</h1>
+        <p>สอบถามข้อมูล รีวิวเพิ่มเติม หรือสั่งจองกุ้งเผาล่วงหน้า</p>
+    </header>
+
+    <nav>
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">ความเป็นมาและเคล็ดลับ</a>
+        <a href="gallery.html">แกลเลอรี & วิดีโอ</a>
+        <a href="table.html">ตารางขนาดและราคา</a>
+        <a href="contact.html" class="active">สั่งจอง / ติดต่อเรา</a>
+    </nav>
+
+    <div class="top-bar">
+        <span id="clock"></span>
+        <button class="theme-btn" onclick="toggleTheme()">🌓 เปลี่ยนธีมสี</button>
+    </div>
+
+    <main>
+        <h2>แบบฟอร์มติดต่อ / สั่งจองล่วงหน้า</h2>
+        <form id="contactForm" onsubmit="return validateForm(event)">
+            <label for="fullname">ชื่อ - นามสกุล:</label>
+            <input type="text" id="fullname" placeholder="กรอกชื่อ-นามสกุลของคุณ">
+
+            <label for="email">อีเมลติดต่อ:</label>
+            <input type="email" id="email" placeholder="example@email.com">
+
+            <label for="size">ขนาดกุ้งที่สนใจ:</label>
+            <select id="size">
+                <option value="jumbo">ไซส์จัมโบ้ (3-4 ตัว/กก.)</option>
+                <option value="large">ไซส์ใหญ่ (5-7 ตัว/กก.)</option>
+                <option value="medium">ไซส์กลาง (8-10 ตัว/กก.)</option>
+                <option value="small">ไซส์เล็ก (12-15 ตัว/กก.)</option>
+            </select>
+
+            <label for="message">รายละเอียดเพิ่มเติม / ข้อความ:</label>
+            <textarea id="message" rows="4" placeholder="ระบุจำนวนกิโลกรัม วันเวลาที่รับ หรือข้อเสนอแนะ..."></textarea>
+
+            <button type="submit">ส่งข้อมูล</button>
+        </form>
+        <p id="form-result" style="margin-top: 15px; font-weight: bold;"></p>
+    </main>
+
+    <footer>
+        <p>จัดทำโดย [นาย อนพัช ทองอ่อน] | <a href="https://www.google.com/maps/dir//13.0705001,99.9601748/@13.0705354,99.9599414,19z?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">ดูแผนที่ร้านอาหาร</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
